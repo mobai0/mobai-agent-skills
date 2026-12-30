@@ -1,0 +1,11 @@
+name: "staff_roster_scheduling"
+title: "月度客服排班"
+description: "按硬约束和个人休假要求生成月度客服排班表，先证明要求冲突时每天缺几人并给出取舍选项，用户拍板后直接生产正式版，适用于客服排班、春节降级服务安排、年假更新和排班邮件确认流程。"
+category: "Work and knowledge"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-29"
+      change: "新建。月度排班第一次做时个人长假在春节中段重叠到每天只剩两三人，硬约束与人数要求本身冲突，先算清缺口并给出召回、降级、错峰三条路，用户选降级后又被未定事项反复追问，明说别问废话直接生产。现有日程技能只覆盖日历落点，不覆盖排班约束求解与冲突取舍。"

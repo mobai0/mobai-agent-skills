@@ -1,0 +1,8 @@
+name: "web_share_delivery"
+title: "网页分享链接交付验收"
+description: "把网页游戏或页面交付成用户能在微信和手机上点开的分享链接，并按真机录屏验收动态体验、不拿生成素材顶替真人原视频、没真机验不报全过，适用于发布、更新同一链接、排查黑屏白屏和逐轮检修后确认新版是否真的上线且能顺畅玩。"
+category: "Creation"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

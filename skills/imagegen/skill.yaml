@@ -1,0 +1,5 @@
+name: "imagegen"
+title: "图像生成工作流"
+description: "用 Muse 现有媒体生成能力做真人质感图像、游戏精灵表与抠像素材的提示词、一致性与交付流程，含 ffmpeg 视频交付：两遍 loudnorm 响度标准化、字幕安全区、抽帧验收、横转竖 9:16 模糊背景与 ASS 逐词字幕、HyperFrames 先批分镜静帧再动效、模板加 JSON 批量渲染变体视频、内容复用事实台账与禁止说法清单、短视频钩子 2 秒具体承诺、抖音 AI 标识误判申诉证据链归档、口播视频文字剪辑 EDL 剪点清单先批再渲染字幕对成片、AI视频五帧漂移检查对主肖像、H.264 yuv420p 手机兼容格式，不接付费外部服务。"
+category: "Creation"
+include_in_prompt: false

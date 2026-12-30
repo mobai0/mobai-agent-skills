@@ -1,0 +1,5 @@
+name: "phaser_core"
+title: "Phaser 3 游戏开发核心"
+description: "用 Phaser 3 开发 2D 网页游戏的核心流程，覆盖场景、精灵、物理、动画、输入与移动端性能，含真人精灵姿态锁定与插值平滑经验。"
+category: "Creation"
+include_in_prompt: false

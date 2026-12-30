@@ -1,0 +1,11 @@
+name: "attachment_grounding"
+title: "附件核实与个人场景图"
+description: "先核实用户这条消息到底附了什么照片、截图或视频，复述看到的内容确认对上后再给建议，并按已知细节和参考照生成用户自己的房间、宠物等个人场景图，适用于看房间、看截图、选商品图、根据录屏找问题、多人运动视频先认准本人再分析动作和做本人场景图。"
+category: "Personal planning"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-29"
+      change: "补多人画面先认人。分析运动视频时把同场另一人当成用户，用户纠正鞋色标记后才发现认错主人。改为先用用户给的标记确认哪个人是他并复述，认不准先问，技术结论结合他自述的打法意图。"

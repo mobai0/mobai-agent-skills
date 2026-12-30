@@ -1,0 +1,14 @@
+name: "scheduling_calendar_destination"
+title: "日历落点与节次时间"
+description: "把日程同步到日历时，先确认用户指定的日历系统，再把第几节这类序号换算成具体钟点，写完读回核对。"
+category: "Communication"
+include_in_prompt: true
+amends:
+  skill: scheduling
+  reviewed_revision: 81cf21a877c06a195e1beea3534f29c48959637c0a6227e79133d355a232c4a1
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-19"
+      change: "新建 scheduling 修正。源于用户说手机日历同步后日程被放进未指定的日历系统，已知第几节课却设成全天，用户当场纠正。基础技能未覆盖落点选择和序号换算。"

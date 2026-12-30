@@ -1,0 +1,5 @@
+name: "badminton_physics"
+title: "羽毛球物理"
+description: "按不对称轨迹与二次阻力模型实现和校验羽毛球球路、步法与双打轮转，适用于羽毛球游戏开发、轨迹验收和科普内容。"
+category: "Creation"
+include_in_prompt: false

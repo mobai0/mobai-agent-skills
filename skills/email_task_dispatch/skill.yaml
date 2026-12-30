@@ -1,0 +1,16 @@
+name: "email_task_dispatch"
+title: "邮件派活与多智能体协作核实"
+description: "用邮件给 Muse 或多个智能体派活、收结果和互通协作时，先逐项核实邮箱与自动执行能力并做端到端测试，区分已验证、理论支持和不支持，适用于统一任务调度邮箱、收到任务书邮件及时报要点等确认后推进、邮件指令自动执行和跨账号协作链路排查。"
+category: "Work and knowledge"
+include_in_prompt: true
+amends:
+  skill: email_management
+  reviewed_revision: aba9e13b30f4de63ceebb1f51201535217ca76b9bd03475f507abe19a4123dc7
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-28"
+      change: "新建 email_management 修正。用户建多智能体协作系统并逐项问邮箱能力时，回答把理论支持和已验证混在一起，随后测试邮件没进专属收件箱、另一边查邮箱被权限拦、邮件指令每轮都要回主聊确认、合并回报两次卡发送审批超时，用户被迫亲自指挥多轮链路排查。基础技能只覆盖选邮箱和收发，不覆盖派活链路的端到端核实与审批超时处理。"
+    - date: "2026-12-29"
+      change: "补收到任务邮件先报。用户追问为何不看邮箱里的任务消息，看过却没有告诉他也没有推进，随后又问另一封关于简历的邮件。改为每个收件箱分别查清，任务书到后第一时间报发件人主题编号和要点并明说未执行，用户确认后立刻推进。"

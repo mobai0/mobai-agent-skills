@@ -1,0 +1,5 @@
+name: "asset_license_audit"
+title: "资产许可证审计"
+description: "登记和审计游戏模型、贴图、动作等资产的来源、许可证与署名要求，适用于资产选型、接入前核查和发布前商用风险排查。"
+category: "Creation"
+include_in_prompt: false

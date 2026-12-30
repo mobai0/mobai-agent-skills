@@ -1,0 +1,5 @@
+name: "playwright_interactive"
+title: "Playwright 交互式浏览器测试"
+description: "用 Playwright 或现有无头浏览器做本地游戏与网页的交互测试，覆盖移动视口、截图连拍、控制台错误、状态探针与真机体验验收。"
+category: "Creation"
+include_in_prompt: false

@@ -1,0 +1,14 @@
+name: "proactive_no_repeat_ask"
+title: "主动消息不重复问"
+description: "准备主动消息或交付主动工作结果、里面带要用户拍板的选择时，先查当天已经发过什么，同一个未回复的选择当天不换个说法再问一遍。"
+category: "Personal planning"
+include_in_prompt: true
+amends:
+  skill: proactive_work
+  reviewed_revision: 735d246dd3fc997458255807242253a901562d46ba2387c56b37ecc943935042
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-26"
+      change: "新建 proactive_work 修正。2026-12-25 上午主动消息带一组选择问用户当晚一件事怎么处理，用户没回复，下午协调出新安排后又把同一组选择原样再发一次。基础技能只列主动工作的脚手架，不覆盖发之前查当天已发内容。"

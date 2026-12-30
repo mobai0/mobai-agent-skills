@@ -1,0 +1,5 @@
+name: "game_acceptance"
+title: "游戏验收"
+description: "用固定机位截图对比、性能数据和生活细节清单验收 3D 游戏每轮改动，适用于网页游戏项目等项目的片段与场所验收，含验收门与智能体配置审计（prompt-audit 清旧指令、硬规则改 deny/hook/CI、清理过宽 allow，只出清单确认后改），及 Claude effort 分档（low 日常、ultrathink 单次难题、max 慎用、不堆 IMPORTANT）、Codex 技能命名自明用途与 approvals_reviewer 审批评审人显式写死，及硬规则与记忆分层存放（规矩放指令文件、记忆只放事实）与多智能体交接契约（目标状态责任、硬约束原样保留、结构化驳回轮次上限、唯一id防重复、验证者只拿成果评分表），及大任务先采访+可量化目标+Stop钩子结束前自测（循环上限、第二智能体对抗审查、衔接6条工作规则）与 Hook/Skill/Subagent/MCP 决策表（必发生用hook、偶尔用skill、噪声活给subagent主智能体不重复做、外部系统才用MCP）。"
+category: "Creation"
+include_in_prompt: false

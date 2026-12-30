@@ -1,0 +1,11 @@
+name: "deadline_count_check"
+title: "到期与数量先算再报"
+description: "报到期日、剩余天数、剩余次数、条数和时长前先算清口径与基准，适用于课程权限、邀请额度、待办条数、库存、还款金额与分期规则和任何用户会据此行动的数字。"
+category: "Personal planning"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-29"
+      change: "补还款金额先核产品规则。给还款方案时套用了最低还款的算法，用户发截图纠正该产品最多只能分期一部分、剩余必须当期还清。改为先读全截图规则再算缺口，必须还清与可分期与私人借款分开列。"

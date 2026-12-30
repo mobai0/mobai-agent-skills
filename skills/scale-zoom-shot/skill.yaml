@@ -1,0 +1,5 @@
+name: "scale-zoom-shot"
+title: "尺度缩放长镜头"
+description: "Powers of Ten 尺度缩放长镜头手法：程序化场景一条对数缩放镜头跨数量级钻入/拉出，分层场景交叉淡化、实例化复制+雾+逆光藏重复、刻度 UI 标尺度、首尾循环。2026-12-22 从用户发的 Claude 森林缩放抖音视频抽帧拆解学得，用户明确要求学习此手法；做网页游戏项目开场/宣传镜头、尺度缩放、钻进微观类镜头时使用。只学手法不复制原画面音乐。"
+category: "Creation"
+include_in_prompt: false

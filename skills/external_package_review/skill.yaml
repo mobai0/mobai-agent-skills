@@ -1,0 +1,11 @@
+name: "external_package_review"
+title: "外部代码包审查与交接"
+description: "审查用户转来的单文件应用、重构包或另一个 AI 做的代码，核算法与逻辑准确性、安全性和操作体验，逐项判断目标平台能支持哪些机制，并打包交接材料给下一个审查者，适用于审查这个包、确认平台能否部署和把源码打包发给另一个 AI。"
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-29"
+      change: "新建。一天内三次同类工作，用户先后转来另一个 AI 做的离线单文件、要求打包完整源码给对方、再转来重构参考包确认平台支持哪些机制。现有安全审查技能未托管且只覆盖装开源项目前的轻量清单，不覆盖算法交叉验证、平台机制映射、交接包边界和独立复审防锚定。转包复审时附了自己结论，对方结论一致不能算独立验证。"

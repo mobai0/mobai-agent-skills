@@ -1,0 +1,14 @@
+name: "meeting_dictation_intake"
+title: "会议口述整理"
+description: "用户用语音或分段文字口述会议和沟通内容、让你整理成纪要或日报素材时，先安静听完、按人分开收全、核对人名再提炼，不打断、不漏掉任何一方。"
+category: "Work and knowledge"
+include_in_prompt: true
+amends:
+  skill: meeting_follow_up
+  reviewed_revision: 197712196c2437bb0d3fc4c2009650ec11c1c0a1ecf1ebb7f3d7cf25e4142507
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-25"
+      change: "新建 meeting_follow_up 修正。用户口述沟通内容整理纪要时，提炼版漏掉一整方、主要人物的需求被压缩、参会人和人名沿用旧稿错误，口述中途多次插话被用户连说别打断，文风在书面和太口语之间来回。基础技能只覆盖已有记录的提取，不覆盖口述接收。"
